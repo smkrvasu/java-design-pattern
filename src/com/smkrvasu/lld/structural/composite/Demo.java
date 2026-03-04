@@ -13,7 +13,7 @@ public class Demo {
         // Premium package (nested composite)
         TravelPackage premiumPackage = new TravelPackage("premiumPackage");
         premiumPackage.addComponent(holidayPackage);
-        premiumPackage.addComponent(hotel);
+        premiumPackage.addComponent(tour);
 
         flight.showDetails();
         holidayPackage.showDetails();
